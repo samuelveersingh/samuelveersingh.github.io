@@ -504,7 +504,25 @@
     <!-- ============== PUBLICATIONS ============== -->
     <section class="block" id="publications">
       <div class="eyebrow">Publications</div>
-      <h2>Out in the world.</h2>
+      <h2>Conference papers</h2>
+
+      <div class="feature reveal" style="margin-top:24px">
+        <div class="img">
+          <img src="MatFAE.png" alt="MatFAE overview: SPD matrix trajectories on a manifold are mapped to Euclidean curves, encoded as points in a latent space, and decoded back to the manifold" loading="lazy" />
+          <div class="badge">ICLR 2027 · CORE A*</div>
+        </div>
+        <div class="body">
+          <div class="venue">MatFAE · International Conference on Learning Representations</div>
+          <h3>Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold</h3>
+          <p class="authors"><b>Samuel V. Singh</b>, Mimi Zhang &nbsp;·&nbsp; ICLR 2027, poster</p>
+          <p>We here develop a functional neural network, termed <b>MatFAE</b>, for learning trajectories on the Riemannian manifold of symmetric positive definite (SPD) matrices. MatFAE features intrinsic layers that map manifold-valued functions to Euclidean vector-valued functions, followed by a functional layer that projects them into a finite-dimensional Euclidean space. Unlike most neural networks for discrete-time sequences, MatFAE treats each sequence as a continuous function and can therefore encode trajectory dynamics (e.g., first-order derivatives) in its latent representations. Additionally, the morphology of the functional weights in the functional layer offers interpretability by revealing the regions of the input functional data that contribute most to the latent representations. We justify the design principles and properties of each intrinsic layer and detail how matrix factorization is handled during backpropagation. We apply MatFAE to a range of fMRI datasets, demonstrating its ability to efficiently learn informative representations from high-dimensional SPD trajectories and its practical value for real-world neuroimaging analysis.</p>
+          <div class="cta-row" style="margin-top:14px">
+            <a class="btn" href="https://openreview.net/forum?id=lRQA08VHtX" target="_blank" rel="noopener">OpenReview</a>
+            <a class="btn" href="https://arxiv.org/abs/2609.30487" target="_blank" rel="noopener">arXiv</a>
+            <a class="btn" href="https://arxiv.org/pdf/2609.30487" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </div>
+      </div>
 
       <div class="feature reveal" style="margin-top:24px">
         <div class="img">
@@ -521,19 +539,6 @@
             <a class="btn" href="https://github.com/samuelveersingh/FAEclust" target="_blank" rel="noopener">Code</a>
             <a class="btn" href="https://neurips.cc/virtual/2025/loc/san-diego/poster/119833" target="_blank" rel="noopener">NeurIPS page</a>
           </div>
-        </div>
-      </div>
-
-      <h3 style="margin-top:40px;font-size:22px">Conference papers</h3>
-      <div class="card pub-card reveal" style="margin-top:14px">
-        <div class="venue">MatFAE · ICLR 2027 <span class="pill teal" style="margin-left:6px">Accepted · poster</span></div>
-        <h3>Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold</h3>
-        <p class="authors"><b>Samuel V. Singh</b>, Mimi Zhang &nbsp;·&nbsp; International Conference on Learning Representations (ICLR) 2027</p>
-        <p>We here develop a functional neural network, termed <b>MatFAE</b>, for learning trajectories on the Riemannian manifold of symmetric positive definite (SPD) matrices. MatFAE features intrinsic layers that map manifold-valued functions to Euclidean vector-valued functions, followed by a functional layer that projects them into a finite-dimensional Euclidean space. Unlike most neural networks for discrete-time sequences, MatFAE treats each sequence as a continuous function and can therefore encode trajectory dynamics (e.g., first-order derivatives) in its latent representations. Additionally, the morphology of the functional weights in the functional layer offers interpretability by revealing the regions of the input functional data that contribute most to the latent representations. We justify the design principles and properties of each intrinsic layer and detail how matrix factorization is handled during backpropagation. We apply MatFAE to a range of fMRI datasets, demonstrating its ability to efficiently learn informative representations from high-dimensional SPD trajectories and its practical value for real-world neuroimaging analysis.</p>
-        <div class="cta-row" style="margin-top:14px">
-          <a class="btn" href="https://openreview.net/forum?id=lRQA08VHtX" target="_blank" rel="noopener">OpenReview</a>
-          <a class="btn" href="https://arxiv.org/abs/2609.30487" target="_blank" rel="noopener">arXiv</a>
-          <a class="btn" href="https://arxiv.org/pdf/2609.30487" target="_blank" rel="noopener">PDF</a>
         </div>
       </div>
 
