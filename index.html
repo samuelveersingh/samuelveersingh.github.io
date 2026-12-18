@@ -464,7 +464,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>
           </div>
           <h3>Deep Functional Autoencoders</h3>
-          <p>Learning low-dimensional representations of curves that are <em>shape-aware</em>: small nudges in the latent space correspond to interpretable changes in the underlying signal. The substrate of my NeurIPS 2025 work (<b>FAEclust</b>) and of <b>MatFAE</b>, its extension to matrix-valued trajectories.</p>
+          <p>Learning low-dimensional representations of curves that are <em>shape-aware</em>: small nudges in the latent space correspond to interpretable changes in the underlying signal. The substrate of my NeurIPS 2025 work (<b>FAEclust</b>) and of <b>MatFAE</b> (ICLR 2027), its extension to matrix-valued trajectories.</p>
         </div>
 
         <div class="card reveal">
@@ -472,7 +472,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2c-3 3-3 6 0 9 3-3 3-6 0-9z"/><path d="M5 9c0 5 3 9 7 11 4-2 7-6 7-11"/><path d="M9 14c1 1 2 1 3 1s2 0 3-1"/></svg>
           </div>
           <h3>Currently: Neuroimaging</h3>
-          <p>Extending the framework to <b>fMRI</b> dynamic functional connectivity — learning from trajectories of symmetric positive definite matrices that describe brain-region interaction over time (see the <a href="https://arxiv.org/abs/2609.30487" target="_blank" rel="noopener">MatFAE pre-print</a>). Joint work with the group at TCD; more on <a href="https://www.scss.tcd.ie/mimi.zhang/" target="_blank" rel="noopener">Mimi Zhang's website</a>.</p>
+          <p>Extending the framework to <b>fMRI</b> dynamic functional connectivity — learning from trajectories of symmetric positive definite matrices that describe brain-region interaction over time (see the <a href="https://openreview.net/forum?id=lRQA08VHtX" target="_blank" rel="noopener">MatFAE paper</a>, ICLR 2027). Joint work with the group at TCD; more on <a href="https://www.scss.tcd.ie/mimi.zhang/" target="_blank" rel="noopener">Mimi Zhang's website</a>.</p>
         </div>
 
         <div class="card reveal">
@@ -524,6 +524,19 @@
         </div>
       </div>
 
+      <h3 style="margin-top:40px;font-size:22px">Conference papers</h3>
+      <div class="card pub-card reveal" style="margin-top:14px">
+        <div class="venue">MatFAE · ICLR 2027 <span class="pill teal" style="margin-left:6px">Accepted · poster</span></div>
+        <h3>Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold</h3>
+        <p class="authors"><b>Samuel V. Singh</b>, Mimi Zhang &nbsp;·&nbsp; International Conference on Learning Representations (ICLR) 2027</p>
+        <p>We here develop a functional neural network, termed <b>MatFAE</b>, for learning trajectories on the Riemannian manifold of symmetric positive definite (SPD) matrices. MatFAE features intrinsic layers that map manifold-valued functions to Euclidean vector-valued functions, followed by a functional layer that projects them into a finite-dimensional Euclidean space. Unlike most neural networks for discrete-time sequences, MatFAE treats each sequence as a continuous function and can therefore encode trajectory dynamics (e.g., first-order derivatives) in its latent representations. Additionally, the morphology of the functional weights in the functional layer offers interpretability by revealing the regions of the input functional data that contribute most to the latent representations. We justify the design principles and properties of each intrinsic layer and detail how matrix factorization is handled during backpropagation. We apply MatFAE to a range of fMRI datasets, demonstrating its ability to efficiently learn informative representations from high-dimensional SPD trajectories and its practical value for real-world neuroimaging analysis.</p>
+        <div class="cta-row" style="margin-top:14px">
+          <a class="btn" href="https://openreview.net/forum?id=lRQA08VHtX" target="_blank" rel="noopener">OpenReview</a>
+          <a class="btn" href="https://arxiv.org/abs/2609.30487" target="_blank" rel="noopener">arXiv</a>
+          <a class="btn" href="https://arxiv.org/pdf/2609.30487" target="_blank" rel="noopener">PDF</a>
+        </div>
+      </div>
+
       <h3 style="margin-top:40px;font-size:22px">Workshop papers</h3>
       <div class="card pub-card reveal" style="margin-top:14px">
         <div class="venue">CLASP · NeurIPS 2026 Workshop GDDL <span class="pill teal" style="margin-left:6px">Accepted · poster</span></div>
@@ -536,18 +549,6 @@
         </div>
       </div>
 
-      <h3 style="margin-top:40px;font-size:22px">Pre-prints</h3>
-      <div class="card pub-card reveal" style="margin-top:14px">
-        <div class="venue">MatFAE · arXiv:2609.30487 · Sep 2026 <span class="pill amber" style="margin-left:6px">Pre-print · under review</span></div>
-        <h3>Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold</h3>
-        <p class="authors"><b>Samuel V. Singh</b>, Mimi Zhang &nbsp;·&nbsp; cs.LG, stat.ML</p>
-        <p>We develop <b>MatFAE</b>, a functional neural network for learning trajectories on the Riemannian manifold of symmetric positive definite (SPD) matrices. Intrinsic layers map manifold-valued functions to Euclidean vector-valued functions, and a functional layer projects them into a finite-dimensional Euclidean space. Because each sequence is treated as a continuous function, the latent representations can encode trajectory dynamics, while the functional weights reveal which regions of the input contribute most. Applied to a range of fMRI datasets, MatFAE efficiently learns informative representations from high-dimensional SPD trajectories.</p>
-        <div class="cta-row" style="margin-top:14px">
-          <a class="btn" href="https://arxiv.org/abs/2609.30487" target="_blank" rel="noopener">arXiv</a>
-          <a class="btn" href="https://arxiv.org/pdf/2609.30487" target="_blank" rel="noopener">PDF</a>
-        </div>
-      </div>
-
     </section>
 
     <!-- ============== NEWS ============== -->
@@ -555,6 +556,10 @@
       <div class="eyebrow">News</div>
       <h2>Recent updates.</h2>
       <div class="news" style="margin-top:24px">
+        <div class="news-item reveal">
+          <div class="date">Dec 2026</div>
+          <div class="text"><span class="tag t-award">Accepted</span> <b>MatFAE</b>: <em>Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold</em>, with Mimi Zhang, accepted as a poster at <b>ICLR 2027</b>. <a href="https://openreview.net/forum?id=lRQA08VHtX" target="_blank" rel="noopener">OpenReview</a> · <a href="https://arxiv.org/abs/2609.30487" target="_blank" rel="noopener">arXiv</a>. 🎉</div>
+        </div>
         <div class="news-item reveal">
           <div class="date">29 Sep 2026</div>
           <div class="text"><span class="tag t-award">Accepted</span> <b>CLASP: Elastic Shape Clustering of Closed Curves</b> accepted as a poster at the <a href="https://gddl-neurips-2026.github.io/" target="_blank" rel="noopener">GDDL workshop</a> at <b>NeurIPS 2026</b>, Paris. <a href="https://openreview.net/forum?id=pTRfBdKNAn" target="_blank" rel="noopener">OpenReview</a>. 🎉</div>
@@ -834,6 +839,10 @@
         <div class="cv-block">
           <div class="cv-label">Awards &amp; honours</div>
           <div class="cv-list">
+            <div class="cv-item coral reveal">
+              <div class="cv-role"><span class="title">ICLR 2027 acceptance</span><span class="org">· CORE A* venue</span></div>
+              <div class="cv-meta">2026</div>
+            </div>
             <div class="cv-item amber reveal">
               <div class="cv-role"><span class="title">NeurIPS 2025 acceptance</span><span class="org">· CORE A* venue</span></div>
               <div class="cv-meta">2025</div>
